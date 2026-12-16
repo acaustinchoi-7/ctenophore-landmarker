@@ -1,0 +1,17 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Trained models and test outputs (large, and trained on unpublished lab data)
+*.pt
+test_*.json
+
+# Lab data and results (unpublished): kept on the lab computer only
+analysis/design.csv
+analysis/landmarks.csv
+analysis/results/
+example results.png
+*.tif
+*.tiff
+* - AI landmarks/

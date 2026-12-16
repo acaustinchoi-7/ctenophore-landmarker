@@ -1,0 +1,7 @@
+# Python 3.12. For an NVIDIA GPU, install torch/torchvision from https://pytorch.org first (CUDA build), then the rest.
+torch>=2.5
+torchvision>=0.20
+numpy>=2.0
+pillow>=11.0
+tifffile>=2025.1
+roifile>=2025.1

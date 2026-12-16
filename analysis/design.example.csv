@@ -1,0 +1,3 @@
+folder,experiment,line,temperature,density,include,note
+folder name 1,temperature,line A,20,1,yes,Example row: one row per folder of landmarked photos
+folder name 2 - AI landmarks,density,line B,,3,yes,AI folders count only photos checked in the review screen
